@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: stg_streams
+    description: "Cleaned snapshot-level live streams."
+    columns:
+      - name: stream_id
+        tests:
+          - not_null
+      - name: user_id
+        tests:
+          - not_null
+
+  - name: stg_creators
+    description: "Cleaned broadcaster profiles with normalized tiers."
+    columns:
+      - name: user_id
+        tests:
+          - not_null
+      - name: broadcaster_type
+        tests:
+          - accepted_values:
+              values: ['partner', 'affiliate', 'normal']
+
+  - name: stg_videos
+    description: "Cleaned VOD metadata with live_recording and short_fragment flags."
+    columns:
+      - name: video_id
+        tests:
+          - not_null
+
+  - name: mart_stream_sessions
+    description: "Session-grain stream summary eliminating multi-snapshot double-counting."
+    columns:
+      - name: stream_id
+        tests:
+          - unique
+          - not_null
+      - name: broadcaster_type
+        tests:
+          - accepted_values:
+              values: ['partner', 'affiliate', 'normal']
+
+  - name: mart_game_market_structure
+    description: "Game market concentration (HHI) and supply-demand ratios."
+    columns:
+      - name: game_id
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_creator_live_vs_vod
+    description: "Unified creator scouting mart combining Live, Followers & Completed VODs."
+    columns:
+      - name: user_id
+        tests:
+          - unique
+          - not_null

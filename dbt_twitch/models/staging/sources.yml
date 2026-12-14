@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    description: "Raw snapshot landing tables loaded incrementally from Bronze Parquet partitions."
+    tables:
+      - name: raw_streams
+        description: "Live Twitch streams per snapshot_id."
+      - name: raw_creators
+        description: "Broadcaster account profiles per snapshot_id."
+      - name: raw_games
+        description: "Game and IRL category metadata per snapshot_id."
+      - name: raw_channels
+        description: "Channel enrichment including follower_count, is_branded_content & labels."
+      - name: raw_videos
+        description: "VOD archives per sampled creator."

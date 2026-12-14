@@ -3,12 +3,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
-data/raw/
-data/bronze/
-data/processed/
-data/warehouse/
-notebook/data/
 logs/
-dbt_twitch/target/
-dbt_twitch/logs/
-dbt_twitch/dbt_packages/

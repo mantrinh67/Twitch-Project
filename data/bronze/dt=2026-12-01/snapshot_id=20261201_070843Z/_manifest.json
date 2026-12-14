@@ -1,0 +1,27 @@
+{
+  "snapshot_id": "20261201_070843Z",
+  "dt": "2026-12-01",
+  "source": "csv_backfill",
+  "written_at_utc": "2026-12-10T10:40:19.166260+00:00",
+  "elapsed_seconds": null,
+  "tables": {
+    "streams": {
+      "rows": 998,
+      "columns": 17,
+      "file": "streams.parquet",
+      "bytes": 185439
+    },
+    "creators": {
+      "rows": 998,
+      "columns": 12,
+      "file": "creators.parquet",
+      "bytes": 209507
+    },
+    "games": {
+      "rows": 184,
+      "columns": 6,
+      "file": "games.parquet",
+      "bytes": 13468
+    }
+  }
+}

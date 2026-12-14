@@ -1,0 +1,537 @@
+game_id,game_name,igdb_id,is_gaming_category,box_art_url,collected_at
+0,Uncategorized,,False,,2026-12-14 08:58:37.757308+00:00
+9402,Resident Evil Zero,970,True,https://static-cdn.jtvnw.net/ttv-boxart/9402_IGDB-285x380.jpg,2026-12-01 07:08:52.226474+00:00
+29635,Far Cry 3,529,True,https://static-cdn.jtvnw.net/ttv-boxart/29635_IGDB-285x380.jpg,2026-12-01 07:08:52.226474+00:00
+1046,The Elder Scrolls II: Daggerfall,53,True,https://static-cdn.jtvnw.net/ttv-boxart/1046_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+7665,Harry Potter and the Chamber of Secrets,3941,True,https://static-cdn.jtvnw.net/ttv-boxart/7665_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+496735,Barotrauma,27344,True,https://static-cdn.jtvnw.net/ttv-boxart/496735_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+16933,Rayman,1963,True,https://static-cdn.jtvnw.net/ttv-boxart/16933_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+653624336,Lies of P,148241,True,https://static-cdn.jtvnw.net/ttv-boxart/653624336_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+511864,Persona 5 Royal,114283,True,https://static-cdn.jtvnw.net/ttv-boxart/511864_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+494436328,The Bazaar,144274,True,https://static-cdn.jtvnw.net/ttv-boxart/494436328_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+368872488,COP BASTARD,183657,True,https://static-cdn.jtvnw.net/ttv-boxart/368872488_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+499028,Stormworks: Build and Rescue,36623,True,https://static-cdn.jtvnw.net/ttv-boxart/499028_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+11282,FINAL FANTASY VIII,425,True,https://static-cdn.jtvnw.net/ttv-boxart/11282_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1447325110,The Texas Chain Saw Massacre,185238,True,https://static-cdn.jtvnw.net/ttv-boxart/1447325110_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1907471954,Altitude Zero,425764,True,https://static-cdn.jtvnw.net/ttv-boxart/1907471954_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1735523241,Resident Evil 4,145191,True,https://static-cdn.jtvnw.net/ttv-boxart/1735523241_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+17085,Quiz Show,79378,True,https://static-cdn.jtvnw.net/ttv-boxart/17085_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+2105229629,Xenoblade Chronicles 2: Nintendo Switch 2 Edition,405447,True,https://static-cdn.jtvnw.net/ttv-boxart/2105229629_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+18871,Mario Kart Wii,2183,True,https://static-cdn.jtvnw.net/ttv-boxart/18871_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+5815,FINAL FANTASY III,426,True,https://static-cdn.jtvnw.net/ttv-boxart/5815_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+23894,Call of Duty: Black Ops,545,True,https://static-cdn.jtvnw.net/ttv-boxart/23894_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+353006782,DressMaker,168654,True,https://static-cdn.jtvnw.net/ttv-boxart/353006782_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+843638183,CrisisX,313921,True,https://static-cdn.jtvnw.net/ttv-boxart/843638183_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+919012536,Among Us,353925,True,https://static-cdn.jtvnw.net/ttv-boxart/919012536_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1015838409,Booster Pack Heroes,400386,True,https://static-cdn.jtvnw.net/ttv-boxart/1015838409_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+16407,Might and Magic VI: The Mandate of Heaven,790,True,https://static-cdn.jtvnw.net/ttv-boxart/16407_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+67647,ROUTINE,8948,True,https://static-cdn.jtvnw.net/ttv-boxart/67647_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+114524791,Shadowverse: Worlds Beyond,339985,True,https://static-cdn.jtvnw.net/ttv-boxart/114524791_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+266295573,Killer Issues,429056,True,https://static-cdn.jtvnw.net/ttv-boxart/266295573_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+547501449,Frostpunk 2,164290,True,https://static-cdn.jtvnw.net/ttv-boxart/547501449_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+140754247,Zelda,152362,True,https://static-cdn.jtvnw.net/ttv-boxart/140754247_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1029904029,Neva,250621,True,https://static-cdn.jtvnw.net/ttv-boxart/1029904029_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1299859169,Jeopardy,242735,True,https://static-cdn.jtvnw.net/ttv-boxart/1299859169_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1384848573,SHRED A BILLION,429388,True,https://static-cdn.jtvnw.net/ttv-boxart/1384848573_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+27602,Pokémon Black/White,,True,https://static-cdn.jtvnw.net/ttv-boxart/27602-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+497456,Days Gone,19561,True,https://static-cdn.jtvnw.net/ttv-boxart/497456_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+987413865,Deadly Days: Roadtrip,314090,True,https://static-cdn.jtvnw.net/ttv-boxart/987413865_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+372982541,Ghillie Wars,431541,True,https://static-cdn.jtvnw.net/ttv-boxart/372982541_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+496043,SteamWorld Dig 2,27433,True,https://static-cdn.jtvnw.net/ttv-boxart/496043_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+250649084,SILENT HILL 2,222341,True,https://static-cdn.jtvnw.net/ttv-boxart/250649084_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1813168901,LEGO Batman: Legacy of the Dark Knight,361855,True,https://static-cdn.jtvnw.net/ttv-boxart/1813168901_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1990731722,Romancing SaGa 2: Revenge of the Seven,306154,True,https://static-cdn.jtvnw.net/ttv-boxart/1990731722_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+491177,Slime Rancher,16287,True,https://static-cdn.jtvnw.net/ttv-boxart/491177_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+185606059,Fatal Fury: City of the Wolves,260321,True,https://static-cdn.jtvnw.net/ttv-boxart/185606059_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+10205,Carmageddon TDR 2000,1884,True,https://static-cdn.jtvnw.net/ttv-boxart/10205_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+511399,Super Mario Maker 2,115276,True,https://static-cdn.jtvnw.net/ttv-boxart/511399_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+495586425,Space Warlord Baby Trading Simulator,380432,True,https://static-cdn.jtvnw.net/ttv-boxart/495586425_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+518205,Lost in Random,119285,True,https://static-cdn.jtvnw.net/ttv-boxart/518205_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+31618756,Flesh Grinding,430648,True,https://static-cdn.jtvnw.net/ttv-boxart/31618756_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+666605016,Welcome to the Game III,375315,True,https://static-cdn.jtvnw.net/ttv-boxart/666605016_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1306834169,I.K.E.M.E.N Go,230491,True,https://static-cdn.jtvnw.net/ttv-boxart/1306834169_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+1826300051,Mario Kart World,338067,True,https://static-cdn.jtvnw.net/ttv-boxart/1826300051_IGDB-285x380.jpg,2026-12-01 07:13:12.511069+00:00
+65360,Go,,True,https://static-cdn.jtvnw.net/ttv-boxart/65360-285x380.jpg,2026-12-09 09:58:13.428316+00:00
+350287257,Last Pirates: Die Together,397402,True,https://static-cdn.jtvnw.net/ttv-boxart/350287257_IGDB-285x380.jpg,2026-12-09 09:58:13.428316+00:00
+460951,Geometry Dash,11642,True,https://static-cdn.jtvnw.net/ttv-boxart/460951_IGDB-285x380.jpg,2026-12-09 09:58:13.428316+00:00
+4609,Serious Sam II,787,True,https://static-cdn.jtvnw.net/ttv-boxart/4609_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+509670,Science & Technology,,False,https://static-cdn.jtvnw.net/ttv-boxart/509670-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+93831413,Solateria,311932,True,https://static-cdn.jtvnw.net/ttv-boxart/93831413_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+490948,The Isle,25838,True,https://static-cdn.jtvnw.net/ttv-boxart/490948_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+2005329090,Jinro Metropolis,325996,True,https://static-cdn.jtvnw.net/ttv-boxart/2005329090_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+1036710512,Palworld,151665,True,https://static-cdn.jtvnw.net/ttv-boxart/1036710512_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+3951,RF Online,22579,True,https://static-cdn.jtvnw.net/ttv-boxart/3951_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+2866138,Planet Crafter,182874,True,https://static-cdn.jtvnw.net/ttv-boxart/2866138_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+1597660489,RESIDENT EVIL: requiem,347668,True,https://static-cdn.jtvnw.net/ttv-boxart/1597660489_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+1450542619,Don't Fret,289433,True,https://static-cdn.jtvnw.net/ttv-boxart/1450542619_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+735904419,ARK: Survival Ascended,250509,True,https://static-cdn.jtvnw.net/ttv-boxart/735904419_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+654431776,Unharvest,420600,True,https://static-cdn.jtvnw.net/ttv-boxart/654431776_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+532988445,PowerWash Simulator 2,335439,True,https://static-cdn.jtvnw.net/ttv-boxart/532988445_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+78483254,HANDS OVER,403826,True,https://static-cdn.jtvnw.net/ttv-boxart/78483254_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+512923,Baldur's Gate 3,119171,True,https://static-cdn.jtvnw.net/ttv-boxart/512923_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+213085028,Piss,136133,True,https://static-cdn.jtvnw.net/ttv-boxart/213085028_IGDB-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+43579844,Lego & Brickbuilding,,True,https://static-cdn.jtvnw.net/ttv-boxart/43579844-285x380.jpg,2026-12-09 09:59:45.429349+00:00
+950735571,Azur Promilia,292809,True,https://static-cdn.jtvnw.net/ttv-boxart/950735571_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1937599489,The Quarry,194404,True,https://static-cdn.jtvnw.net/ttv-boxart/1937599489_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+847310440,Valor Mortis,361833,True,https://static-cdn.jtvnw.net/ttv-boxart/847310440_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+36799602,Clair Obscur: Expedition 33,305152,True,https://static-cdn.jtvnw.net/ttv-boxart/36799602_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+504463,Tom Clancy's The Division 2,90099,True,https://static-cdn.jtvnw.net/ttv-boxart/504463_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+6521,Grand Theft Auto: San Andreas,732,True,https://static-cdn.jtvnw.net/ttv-boxart/6521_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+512708,Mahjong Soul,117263,True,https://static-cdn.jtvnw.net/ttv-boxart/512708_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+505045,DOFUS Touch,96289,True,https://static-cdn.jtvnw.net/ttv-boxart/505045_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2013539540,Blue Prince,149657,True,https://static-cdn.jtvnw.net/ttv-boxart/2013539540_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2056946408,Crash Team Racing Nitro-Fueled,113113,True,https://static-cdn.jtvnw.net/ttv-boxart/2056946408_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2052017714,Origins Trading Card Game,412262,True,https://static-cdn.jtvnw.net/ttv-boxart/2052017714_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1875900006,Project Zero 2: Wii Edition,14409,True,https://static-cdn.jtvnw.net/ttv-boxart/1875900006_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+982348888,ELDEN RING NIGHTREIGN,325591,True,https://static-cdn.jtvnw.net/ttv-boxart/982348888_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1095275650,Hogwarts Legacy,136625,True,https://static-cdn.jtvnw.net/ttv-boxart/1095275650_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+474709880,STAR WARS: Galactic Racer,381248,True,https://static-cdn.jtvnw.net/ttv-boxart/474709880_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1229,Super Mario World,1070,True,https://static-cdn.jtvnw.net/ttv-boxart/1229_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+613430080,Heroes of Newerth Reborn,376014,True,https://static-cdn.jtvnw.net/ttv-boxart/613430080_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+512980,Fall Guys,119313,True,https://static-cdn.jtvnw.net/ttv-boxart/512980-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+496712,Call of Duty: WWII,28204,True,https://static-cdn.jtvnw.net/ttv-boxart/496712_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+271304,7 Days to Die,5574,True,https://static-cdn.jtvnw.net/ttv-boxart/271304_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1756782008,9 Kings,288741,True,https://static-cdn.jtvnw.net/ttv-boxart/1756782008_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1569955542,Minds Beneath Us,152379,True,https://static-cdn.jtvnw.net/ttv-boxart/1569955542_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+40604120,QuestAway,421976,True,https://static-cdn.jtvnw.net/ttv-boxart/40604120_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+515066,SnowRunner,107215,True,https://static-cdn.jtvnw.net/ttv-boxart/515066-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1832841853,Mortal Shell II,347633,True,https://static-cdn.jtvnw.net/ttv-boxart/1832841853_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+82144699,Handwalk,402355,True,https://static-cdn.jtvnw.net/ttv-boxart/82144699_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1515498873,Kingdom Hearts Dream Drop Distance HD,117525,True,https://static-cdn.jtvnw.net/ttv-boxart/1515498873_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490292,DARK SOULS III,11133,True,https://static-cdn.jtvnw.net/ttv-boxart/490292_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1318551149,Q REMASTERED,222250,True,https://static-cdn.jtvnw.net/ttv-boxart/1318551149_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+505884,PUBG MOBILE,95340,True,https://static-cdn.jtvnw.net/ttv-boxart/505884-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+505980,Stoneshard,28649,True,https://static-cdn.jtvnw.net/ttv-boxart/505980_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2083,RuneScape,5611,True,https://static-cdn.jtvnw.net/ttv-boxart/2083_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1494,Call of Duty,621,True,https://static-cdn.jtvnw.net/ttv-boxart/1494_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1910103699,THE FINALS,214417,True,https://static-cdn.jtvnw.net/ttv-boxart/1910103699_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1158884259,Splatoon 3,143613,True,https://static-cdn.jtvnw.net/ttv-boxart/1158884259_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+212742304,Bellwright,244040,True,https://static-cdn.jtvnw.net/ttv-boxart/212742304_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+497431,Skull and Bones,37062,True,https://static-cdn.jtvnw.net/ttv-boxart/497431_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+493217,Gwent: The Witcher Card Game,19474,True,https://static-cdn.jtvnw.net/ttv-boxart/493217_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+7240,Mega Man Legends,1752,True,https://static-cdn.jtvnw.net/ttv-boxart/7240_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1317379021,Look Outside,328140,True,https://static-cdn.jtvnw.net/ttv-boxart/1317379021_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1112609075,Cronos: The New Dawn,320137,True,https://static-cdn.jtvnw.net/ttv-boxart/1112609075_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1083036494,Assetto Corsa EVO,266155,True,https://static-cdn.jtvnw.net/ttv-boxart/1083036494_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+376500771,Hades II,228525,True,https://static-cdn.jtvnw.net/ttv-boxart/376500771_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+21136,WAKFU,9280,True,https://static-cdn.jtvnw.net/ttv-boxart/21136_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1736572793,Castlevania: Belmont's Curse,389434,True,https://static-cdn.jtvnw.net/ttv-boxart/1736572793_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1448964995,ARKNIGHTS: ENDFIELD,194558,True,https://static-cdn.jtvnw.net/ttv-boxart/1448964995_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1330093788,Voices of the Void,224415,True,https://static-cdn.jtvnw.net/ttv-boxart/1330093788_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+375403621,Pokémon Trading Card Game Pocket,288324,True,https://static-cdn.jtvnw.net/ttv-boxart/375403621_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+498482,Age of Empires IV,55029,True,https://static-cdn.jtvnw.net/ttv-boxart/498482_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1418594934,Placid Plastic Duck Simulator,204122,True,https://static-cdn.jtvnw.net/ttv-boxart/1418594934_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1309552789,TANUKI: Pon's Summer,317817,True,https://static-cdn.jtvnw.net/ttv-boxart/1309552789_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490242481,GRAIN ROT,400575,True,https://static-cdn.jtvnw.net/ttv-boxart/490242481_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1828,Disney's Chip 'n Dale Rescue Rangers,6490,True,https://static-cdn.jtvnw.net/ttv-boxart/1828_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+364677525,Date Everything!,310545,True,https://static-cdn.jtvnw.net/ttv-boxart/364677525_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+10033,Banjo-Kazooie,2148,True,https://static-cdn.jtvnw.net/ttv-boxart/10033_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+210457398,Crisol: Theater of Idols,265827,True,https://static-cdn.jtvnw.net/ttv-boxart/210457398_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+13389,Age of Empires II,,True,https://static-cdn.jtvnw.net/ttv-boxart/13389-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+723826053,Subnautica 2,320140,True,https://static-cdn.jtvnw.net/ttv-boxart/723826053_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+667598074,Microscape,411686,True,https://static-cdn.jtvnw.net/ttv-boxart/667598074_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+489767727,FATAL FRAME II: Crimson Butterfly REMAKE,366890,True,https://static-cdn.jtvnw.net/ttv-boxart/489767727_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+512821,Words On Stream,,True,https://static-cdn.jtvnw.net/ttv-boxart/512821-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+14081,Sly Cooper and the Thievius Raccoonus,1798,True,https://static-cdn.jtvnw.net/ttv-boxart/14081_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2094865572,SMITE 2,282566,True,https://static-cdn.jtvnw.net/ttv-boxart/2094865572-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1788326126,Diablo II: Resurrected,142803,True,https://static-cdn.jtvnw.net/ttv-boxart/1788326126-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+513501,Standoff 2,126055,True,https://static-cdn.jtvnw.net/ttv-boxart/513501_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+24324,The Legend of Zelda: Skyward Sword,534,True,https://static-cdn.jtvnw.net/ttv-boxart/24324_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+510389,Shakes and Fidget,18090,True,https://static-cdn.jtvnw.net/ttv-boxart/510389_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+494683,theHunter: Call of the Wild,26381,True,https://static-cdn.jtvnw.net/ttv-boxart/494683_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+115977,The Witcher 3: Wild Hunt,1942,True,https://static-cdn.jtvnw.net/ttv-boxart/115977_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+20050,Perfect World,8747,True,https://static-cdn.jtvnw.net/ttv-boxart/20050_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2104758320,The First Descendant,208476,True,https://static-cdn.jtvnw.net/ttv-boxart/2104758320_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2035559105,Agatha Christie: Murder on the Orient Express,250890,True,https://static-cdn.jtvnw.net/ttv-boxart/2035559105_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+676313093,WWE 2K26,387782,True,https://static-cdn.jtvnw.net/ttv-boxart/676313093_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+404069058,ACE COMBAT 8: WINGS OF THEVE,381247,True,https://static-cdn.jtvnw.net/ttv-boxart/404069058_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518014,Gran Turismo 7,101006,True,https://static-cdn.jtvnw.net/ttv-boxart/518014_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+3963,Chrono Cross,1804,True,https://static-cdn.jtvnw.net/ttv-boxart/3963_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1874168551,Stream Pairs,191270,True,https://static-cdn.jtvnw.net/ttv-boxart/1874168551_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1844151778,Yakuza 5 Remastered,103017,True,https://static-cdn.jtvnw.net/ttv-boxart/1844151778_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1780647523,HITMAN World of Assassination,233571,True,https://static-cdn.jtvnw.net/ttv-boxart/1780647523_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1515862749,Disney Dreamlight Valley,198506,True,https://static-cdn.jtvnw.net/ttv-boxart/1515862749_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+81547232,Henry Halfhead,242335,True,https://static-cdn.jtvnw.net/ttv-boxart/81547232_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1934479857,Queen's Domain,258775,True,https://static-cdn.jtvnw.net/ttv-boxart/1934479857_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1559845263,Town to City,329736,True,https://static-cdn.jtvnw.net/ttv-boxart/1559845263_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+267076630,The Ashen OZ,389497,True,https://static-cdn.jtvnw.net/ttv-boxart/267076630_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+19731,Portal 2,72,True,https://static-cdn.jtvnw.net/ttv-boxart/19731_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+138581,Might & Magic X: Legacy,5641,True,https://static-cdn.jtvnw.net/ttv-boxart/138581_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2060730947,Le Mans Ultimate,253412,True,https://static-cdn.jtvnw.net/ttv-boxart/2060730947_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1926469277,Slots,408663,True,https://static-cdn.jtvnw.net/ttv-boxart/1926469277_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1926347727,Pokémon Sun,18100,True,https://static-cdn.jtvnw.net/ttv-boxart/1926347727_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1743359147,MARVEL SNAP,202279,True,https://static-cdn.jtvnw.net/ttv-boxart/1743359147_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1433665303,Two Point Museum,313595,True,https://static-cdn.jtvnw.net/ttv-boxart/1433665303_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518379,Pokémon UNITE,135381,True,https://static-cdn.jtvnw.net/ttv-boxart/518379_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+14835,Skies of Arcadia Legends,4152,True,https://static-cdn.jtvnw.net/ttv-boxart/14835_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1286077738,Monster Hunter Wilds,279661,True,https://static-cdn.jtvnw.net/ttv-boxart/1286077738_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+600069925,The Plant Shop,381089,True,https://static-cdn.jtvnw.net/ttv-boxart/600069925_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+488001825,Embers of the Uncrowned,399316,True,https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+252427127,Graveyard Cabin,406928,True,https://static-cdn.jtvnw.net/ttv-boxart/252427127_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+516586,Record of Lodoss War -Deedlit in Wonder Labyrinth-,96394,True,https://static-cdn.jtvnw.net/ttv-boxart/516586_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1892320206,Am I Nima,329692,True,https://static-cdn.jtvnw.net/ttv-boxart/1892320206_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509511,Marbles on Stream,116975,True,https://static-cdn.jtvnw.net/ttv-boxart/509511_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+31376,Terraria,1879,True,https://static-cdn.jtvnw.net/ttv-boxart/31376_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2058566581,Mafia II: Definitive Edition,134071,True,https://static-cdn.jtvnw.net/ttv-boxart/2058566581_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1872755582,Elements Destiny,143432,True,https://static-cdn.jtvnw.net/ttv-boxart/1872755582_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+199665106,Hassle Online,208166,True,https://static-cdn.jtvnw.net/ttv-boxart/199665106_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518017,Resident Evil Village,55163,True,https://static-cdn.jtvnw.net/ttv-boxart/518017_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+369252,The Sims 4,3212,True,https://static-cdn.jtvnw.net/ttv-boxart/369252_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+29307,Path of Exile,1911,True,https://static-cdn.jtvnw.net/ttv-boxart/29307_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1771060953,XCOM: Enemy Unknown,1318,True,https://static-cdn.jtvnw.net/ttv-boxart/1771060953_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1299143577,Cozy Game Restoration,394023,True,https://static-cdn.jtvnw.net/ttv-boxart/1299143577_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509667,Food & Drink,,False,https://static-cdn.jtvnw.net/ttv-boxart/509667-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+506430,Trials Rising,103316,True,https://static-cdn.jtvnw.net/ttv-boxart/506430_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+495202,Fire Emblem: Three Houses,26845,True,https://static-cdn.jtvnw.net/ttv-boxart/495202_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+66366,War Thunder,2165,True,https://static-cdn.jtvnw.net/ttv-boxart/66366_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+495711,Need for Speed: Most Wanted,98,True,https://static-cdn.jtvnw.net/ttv-boxart/495711_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+396745148,Tom Clancy's The Division: Resurgence,209288,True,https://static-cdn.jtvnw.net/ttv-boxart/396745148_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1294658629,R.E.P.O.,332780,True,https://static-cdn.jtvnw.net/ttv-boxart/1294658629_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+210472759,Shift at Midnight,352789,True,https://static-cdn.jtvnw.net/ttv-boxart/210472759_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+503495,Conflict of Nations: World War 3,86324,True,https://static-cdn.jtvnw.net/ttv-boxart/503495_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+30367,EarthBound,2899,True,https://static-cdn.jtvnw.net/ttv-boxart/30367_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1515015750,Strinova,260136,True,https://static-cdn.jtvnw.net/ttv-boxart/1515015750_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1383161249,Can 'Em All,425026,True,https://static-cdn.jtvnw.net/ttv-boxart/1383161249_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+499550,Poker Tournament,80399,True,https://static-cdn.jtvnw.net/ttv-boxart/499550_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+497304,Russian Fishing 4,56012,True,https://static-cdn.jtvnw.net/ttv-boxart/497304_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+49619158,Warface,393919,True,https://static-cdn.jtvnw.net/ttv-boxart/49619158_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+505963,Atomic Heart,76747,True,https://static-cdn.jtvnw.net/ttv-boxart/505963_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490356,Shenmue III,11542,True,https://static-cdn.jtvnw.net/ttv-boxart/490356_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1422023940,QSMP,,True,https://static-cdn.jtvnw.net/ttv-boxart/1422023940-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+817050991,Quake II,261085,True,https://static-cdn.jtvnw.net/ttv-boxart/817050991_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+737987407,Enshrouded,248643,True,https://static-cdn.jtvnw.net/ttv-boxart/737987407_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+425135421,MEGA MAN STAR FORCE: Legacy Collection,366898,True,https://static-cdn.jtvnw.net/ttv-boxart/425135421_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+295042126,Woodo,145078,True,https://static-cdn.jtvnw.net/ttv-boxart/295042126_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1763263,nanos world,152927,True,https://static-cdn.jtvnw.net/ttv-boxart/1763263_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+489111,Summoners War: Sky Arena,23622,True,https://static-cdn.jtvnw.net/ttv-boxart/489111_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1832641890,MLB The Show 26,387374,True,https://static-cdn.jtvnw.net/ttv-boxart/1832641890_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1426873999,Heroes of Might & Magic: Olden Era,314543,True,https://static-cdn.jtvnw.net/ttv-boxart/1426873999_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+488782,Karaoke Party,,True,https://static-cdn.jtvnw.net/ttv-boxart/488782-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518018,PRAGMATA,134612,True,https://static-cdn.jtvnw.net/ttv-boxart/518018_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+959576675,DREADMOOR,340334,True,https://static-cdn.jtvnw.net/ttv-boxart/959576675_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+879475506,Hullabaloo,431331,True,https://static-cdn.jtvnw.net/ttv-boxart/879475506_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+436018782,Rayman Legends Retold,404044,True,https://static-cdn.jtvnw.net/ttv-boxart/436018782_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1694957177,Firefighting Simulator: Ignite,335254,True,https://static-cdn.jtvnw.net/ttv-boxart/1694957177_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+807186052,Gloomy Eyes,131773,True,https://static-cdn.jtvnw.net/ttv-boxart/807186052_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1347714165,TROLLHEIM: GNOMES,423849,True,https://static-cdn.jtvnw.net/ttv-boxart/1347714165_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490644,Divinity: Original Sin II,11800,True,https://static-cdn.jtvnw.net/ttv-boxart/490644_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1535225577,The Last of Us Part II Remastered,277143,True,https://static-cdn.jtvnw.net/ttv-boxart/1535225577_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1935938913,IfSunSets,272172,True,https://static-cdn.jtvnw.net/ttv-boxart/1935938913_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1789308250,Assetto Corsa Competizione,89444,True,https://static-cdn.jtvnw.net/ttv-boxart/1789308250_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+922931567,"Pokémon: Let's Go, Pikachu!/Eevee!",,True,https://static-cdn.jtvnw.net/ttv-boxart/922931567-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+515474,NARAKA: BLADEPOINT,127352,True,https://static-cdn.jtvnw.net/ttv-boxart/515474_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+369446,Candy Crush Saga,5636,True,https://static-cdn.jtvnw.net/ttv-boxart/369446_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509538,Animal Crossing: New Horizons,109462,True,https://static-cdn.jtvnw.net/ttv-boxart/509538_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+327598602,Onimusha: Way of the Sword,325602,True,https://static-cdn.jtvnw.net/ttv-boxart/327598602_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1922481316,Fantasy Blacksmith Simulator,410333,True,https://static-cdn.jtvnw.net/ttv-boxart/1922481316_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1367205483,Haishin,431386,True,https://static-cdn.jtvnw.net/ttv-boxart/1367205483_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1338428218,CONTROL Resonant,225582,True,https://static-cdn.jtvnw.net/ttv-boxart/1338428218_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+511229,Pogostuck: Rage With Your Friends,113049,True,https://static-cdn.jtvnw.net/ttv-boxart/511229_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+22848,Red Dead Redemption,434,True,https://static-cdn.jtvnw.net/ttv-boxart/22848_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+8464,Parasite Eve,7357,True,https://static-cdn.jtvnw.net/ttv-boxart/8464_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+831934157,Amanda the Adventurer,202601,True,https://static-cdn.jtvnw.net/ttv-boxart/831934157_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+126493842,Rune Factory: Guardians of Azuma,250922,True,https://static-cdn.jtvnw.net/ttv-boxart/126493842_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+369585,Kingdom Hearts III,2933,True,https://static-cdn.jtvnw.net/ttv-boxart/369585_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+113749,Prime World,15037,True,https://static-cdn.jtvnw.net/ttv-boxart/113749_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+33734,Pokémon Black/White Version 2,,True,https://static-cdn.jtvnw.net/ttv-boxart/33734-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+14805,Metal Gear Solid,375,True,https://static-cdn.jtvnw.net/ttv-boxart/14805_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1520,Ninja Gaiden,7558,True,https://static-cdn.jtvnw.net/ttv-boxart/1520_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+36835823,Eslabong,411092,True,https://static-cdn.jtvnw.net/ttv-boxart/36835823_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+505705,Noita,52006,True,https://static-cdn.jtvnw.net/ttv-boxart/505705_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1189790925,Tidy Bakery,427162,True,https://static-cdn.jtvnw.net/ttv-boxart/1189790925-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1109059789,RetroMMO,140518,True,https://static-cdn.jtvnw.net/ttv-boxart/1109059789_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1901799151,DYNASTY WARRIORS: ORIGINS,303808,True,https://static-cdn.jtvnw.net/ttv-boxart/1901799151_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+587784622,How They Built the Pyramids,429651,True,https://static-cdn.jtvnw.net/ttv-boxart/587784622_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+247207666,Stream Bakery,409789,True,https://static-cdn.jtvnw.net/ttv-boxart/247207666_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+506416,Halo Infinite,103281,True,https://static-cdn.jtvnw.net/ttv-boxart/506416-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2009321156,Dark and Darker,207266,True,https://static-cdn.jtvnw.net/ttv-boxart/2009321156_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1115711128,PlateUp!,151353,True,https://static-cdn.jtvnw.net/ttv-boxart/1115711128_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+851853045,What’s in the Box?,383452,True,https://static-cdn.jtvnw.net/ttv-boxart/851853045_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+435870350,Dragon's Dogma II,115060,True,https://static-cdn.jtvnw.net/ttv-boxart/435870350_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+499463,Getting Over It with Bennett Foddy,72373,True,https://static-cdn.jtvnw.net/ttv-boxart/499463_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+650369907,Fallen Tear: The Ascension,142304,True,https://static-cdn.jtvnw.net/ttv-boxart/650369907_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+33437,Resident Evil 6,1082,True,https://static-cdn.jtvnw.net/ttv-boxart/33437_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+11988,FINAL FANTASY VII,427,True,https://static-cdn.jtvnw.net/ttv-boxart/11988_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+6369,God of War,19560,True,https://static-cdn.jtvnw.net/ttv-boxart/6369_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+494099,Kingdom Hearts HD 1.5 + 2.5 ReMIX,,True,https://static-cdn.jtvnw.net/ttv-boxart/494099-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+493489,Legion TD 2,32680,True,https://static-cdn.jtvnw.net/ttv-boxart/493489_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490100,Lost Ark,26128,True,https://static-cdn.jtvnw.net/ttv-boxart/490100-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+160739900,LurkBait Twitch Fishing,288010,True,https://static-cdn.jtvnw.net/ttv-boxart/160739900_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1954784138,Final Fantasy Resonance,405454,True,https://static-cdn.jtvnw.net/ttv-boxart/1954784138_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1288749557,Dressmaker (2026),,True,https://static-cdn.jtvnw.net/ttv-boxart/1288749557-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+723030544,Stupid Never Dies,381212,True,https://static-cdn.jtvnw.net/ttv-boxart/723030544_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+366412048,Probably Stolen,412177,True,https://static-cdn.jtvnw.net/ttv-boxart/366412048_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+234502996,Towers of Babble,421108,True,https://static-cdn.jtvnw.net/ttv-boxart/234502996_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+491878,BeamNG.drive,17131,True,https://static-cdn.jtvnw.net/ttv-boxart/491878_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+75467,Euro Truck Simulator 2,,True,https://static-cdn.jtvnw.net/ttv-boxart/75467-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+14556,Viewtiful Joe,4229,True,https://static-cdn.jtvnw.net/ttv-boxart/14556_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+483277575,PokéRogue,295252,True,https://static-cdn.jtvnw.net/ttv-boxart/483277575_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518213,It Takes Two,135243,True,https://static-cdn.jtvnw.net/ttv-boxart/518213_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+512864,Eternal Return,135842,True,https://static-cdn.jtvnw.net/ttv-boxart/512864_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+11218,Spyro: A Hero's Tail,1580,True,https://static-cdn.jtvnw.net/ttv-boxart/11218_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+32959,Heroes of the Storm,7313,True,https://static-cdn.jtvnw.net/ttv-boxart/32959_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1464410789,Tanggle,280489,True,https://static-cdn.jtvnw.net/ttv-boxart/1464410789_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1663723394,Gears of War: E-Day,305160,True,https://static-cdn.jtvnw.net/ttv-boxart/1663723394_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+489201,Titanfall 2,17447,True,https://static-cdn.jtvnw.net/ttv-boxart/489201_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490744,Stardew Valley,17000,True,https://static-cdn.jtvnw.net/ttv-boxart/490744_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1982936547,Pokémon,266836,True,https://static-cdn.jtvnw.net/ttv-boxart/1982936547_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1398657661,Anime Squad,159518,True,https://static-cdn.jtvnw.net/ttv-boxart/1398657661_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+18181,FINAL FANTASY TACTICS,428,True,https://static-cdn.jtvnw.net/ttv-boxart/18181_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1041,Diablo II,126,True,https://static-cdn.jtvnw.net/ttv-boxart/1041_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1691122718,Musical Vibes,257971,True,https://static-cdn.jtvnw.net/ttv-boxart/1691122718-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1291765786,Lost Bitcoin,430776,True,https://static-cdn.jtvnw.net/ttv-boxart/1291765786_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+259252710,Station 58,378136,True,https://static-cdn.jtvnw.net/ttv-boxart/259252710_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+511554,Arknights,123395,True,https://static-cdn.jtvnw.net/ttv-boxart/511554_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+508948,Raid: Shadow Legends,109029,True,https://static-cdn.jtvnw.net/ttv-boxart/508948_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+17179,Star Wars: Knights of the Old Republic,116,True,https://static-cdn.jtvnw.net/ttv-boxart/17179_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+5288,Ultima Online,3126,True,https://static-cdn.jtvnw.net/ttv-boxart/5288_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490655,Pokémon GO,12515,True,https://static-cdn.jtvnw.net/ttv-boxart/490655_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+497057,Destiny 2,25657,True,https://static-cdn.jtvnw.net/ttv-boxart/497057-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1939255262,Loftia,252774,True,https://static-cdn.jtvnw.net/ttv-boxart/1939255262_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1046135592,Playrooms,423125,True,https://static-cdn.jtvnw.net/ttv-boxart/1046135592_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+870620989,GLO,165591,True,https://static-cdn.jtvnw.net/ttv-boxart/870620989_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+71581338,Death at Fleming Manor,368174,True,https://static-cdn.jtvnw.net/ttv-boxart/71581338_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+516588,Rise Online World,133581,True,https://static-cdn.jtvnw.net/ttv-boxart/516588_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+460316,Brawlhalla,10233,True,https://static-cdn.jtvnw.net/ttv-boxart/460316_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+65654,The Elder Scrolls Online,1081,True,https://static-cdn.jtvnw.net/ttv-boxart/65654_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+554986534,Legend of Mortal,203852,True,https://static-cdn.jtvnw.net/ttv-boxart/554986534_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+456845141,Zenless Zone Zero,200551,True,https://static-cdn.jtvnw.net/ttv-boxart/456845141_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+350788411,Dirt Town,429690,True,https://static-cdn.jtvnw.net/ttv-boxart/350788411_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+26103869,Dice Hoarder,414657,True,https://static-cdn.jtvnw.net/ttv-boxart/26103869_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509673,Makers & Crafting,,False,https://static-cdn.jtvnw.net/ttv-boxart/509673-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+497480,Detroit: Become Human,14362,True,https://static-cdn.jtvnw.net/ttv-boxart/497480_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1122982998,Dark Souls: Remastered,81085,True,https://static-cdn.jtvnw.net/ttv-boxart/1122982998_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490713,UNDERTALE,12517,True,https://static-cdn.jtvnw.net/ttv-boxart/490713_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1932862044,Guns of Eschaton,408607,True,https://static-cdn.jtvnw.net/ttv-boxart/1932862044_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1890058391,ANOMALITH,402530,True,https://static-cdn.jtvnw.net/ttv-boxart/1890058391_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+120576680,NGL Biathlon 2026,178185,True,https://static-cdn.jtvnw.net/ttv-boxart/120576680_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+498592,I'm Only Sleeping,71001,True,https://static-cdn.jtvnw.net/ttv-boxart/498592_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+460630,Rainbow Six Siege,7360,True,https://static-cdn.jtvnw.net/ttv-boxart/460630-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+263490,Rust,3277,True,https://static-cdn.jtvnw.net/ttv-boxart/263490_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+32399,Counter-Strike,,True,https://static-cdn.jtvnw.net/ttv-boxart/32399-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1687577551,TEMPPAL: OVERGEARED,431500,True,https://static-cdn.jtvnw.net/ttv-boxart/1687577551_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1264310518,Marvel Rivals,294041,True,https://static-cdn.jtvnw.net/ttv-boxart/1264310518_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+25751086,ASKA,230569,True,https://static-cdn.jtvnw.net/ttv-boxart/25751086_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+66170,Warframe,2903,True,https://static-cdn.jtvnw.net/ttv-boxart/66170_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+32982,Grand Theft Auto V,1020,True,https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+29452,Virtual Casino,45517,True,https://static-cdn.jtvnw.net/ttv-boxart/29452_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+24307,Xenoblade Chronicles,2364,True,https://static-cdn.jtvnw.net/ttv-boxart/24307_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+24241,FINAL FANTASY XIV ONLINE,386,True,https://static-cdn.jtvnw.net/ttv-boxart/24241_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1901865180,NTE: Neverness to Everness,308535,True,https://static-cdn.jtvnw.net/ttv-boxart/1901865180_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1535286692,White Knuckle,320734,True,https://static-cdn.jtvnw.net/ttv-boxart/1535286692_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+407314011,Marathon,250630,True,https://static-cdn.jtvnw.net/ttv-boxart/407314011_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+55453844,Street Fighter 6,191692,True,https://static-cdn.jtvnw.net/ttv-boxart/55453844_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+512710,Call of Duty: Warzone,131800,True,https://static-cdn.jtvnw.net/ttv-boxart/512710-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+18881,Command & Conquer: Red Alert 3,959,True,https://static-cdn.jtvnw.net/ttv-boxart/18881_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1702520304,Path of Exile 2,125642,True,https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1311010677,Planet Crafter,143574,True,https://static-cdn.jtvnw.net/ttv-boxart/1311010677_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+515381,Necesse,130788,True,https://static-cdn.jtvnw.net/ttv-boxart/515381_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+492035,Resident Evil,8254,True,https://static-cdn.jtvnw.net/ttv-boxart/492035_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+33214,Fortnite,1905,True,https://static-cdn.jtvnw.net/ttv-boxart/33214-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+29595,Dota 2,,True,https://static-cdn.jtvnw.net/ttv-boxart/29595-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+228327217,Giggleland,340535,True,https://static-cdn.jtvnw.net/ttv-boxart/228327217_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+27471,Minecraft,135400,True,https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+982017546,Palia,151467,True,https://static-cdn.jtvnw.net/ttv-boxart/982017546_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+10609,Pokémon Emerald Version,1517,True,https://static-cdn.jtvnw.net/ttv-boxart/10609_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1820378900,Resident Evil 4,132181,True,https://static-cdn.jtvnw.net/ttv-boxart/1820378900_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1730526563,Killing Floor III,262530,True,https://static-cdn.jtvnw.net/ttv-boxart/1730526563_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1414860634,The Binding of Isaac: Repentance,228374,True,https://static-cdn.jtvnw.net/ttv-boxart/1414860634_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1153282184,just volleyball,419607,True,https://static-cdn.jtvnw.net/ttv-boxart/1153282184_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+448390627,The Witcher 3: Wild Hunt Remastered,415005,True,https://static-cdn.jtvnw.net/ttv-boxart/448390627_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+491168,Clash Royale,15707,True,https://static-cdn.jtvnw.net/ttv-boxart/491168_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+7690,Resident Evil Code: Veronica X HD,20622,True,https://static-cdn.jtvnw.net/ttv-boxart/7690_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+758912766,Reshine,399078,True,https://static-cdn.jtvnw.net/ttv-boxart/758912766_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+709941216,Endacopia,225604,True,https://static-cdn.jtvnw.net/ttv-boxart/709941216_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+66082,Games + Demos,,True,https://static-cdn.jtvnw.net/ttv-boxart/66082-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2770,Tomb Raider,1164,True,https://static-cdn.jtvnw.net/ttv-boxart/2770_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1267582829,Aniimo,348202,True,https://static-cdn.jtvnw.net/ttv-boxart/1267582829_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+771448419,AION 2,117297,True,https://static-cdn.jtvnw.net/ttv-boxart/771448419_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+513143,Teamfight Tactics,120176,True,https://static-cdn.jtvnw.net/ttv-boxart/513143-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+511224,Apex Legends,114795,True,https://static-cdn.jtvnw.net/ttv-boxart/511224-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509659,ASMR,,False,https://static-cdn.jtvnw.net/ttv-boxart/509659-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+493057,PUBG: BATTLEGROUNDS,27789,True,https://static-cdn.jtvnw.net/ttv-boxart/493057-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+19619,Tibia,9596,True,https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1987896617,Dune: Awakening,214394,True,https://static-cdn.jtvnw.net/ttv-boxart/1987896617_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1173887206,"Warhammer 40,000: Rogue Trader",203259,True,https://static-cdn.jtvnw.net/ttv-boxart/1173887206_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+516866,STALZONE,133748,True,https://static-cdn.jtvnw.net/ttv-boxart/516866_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+459931,Old School RuneScape,79824,True,https://static-cdn.jtvnw.net/ttv-boxart/459931_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+138585,Hearthstone,1279,True,https://static-cdn.jtvnw.net/ttv-boxart/138585-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+27546,World of Tanks,1184,True,https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+20596,Dofus,18337,True,https://static-cdn.jtvnw.net/ttv-boxart/20596_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1669470662,EverQuest Legends,395827,True,https://static-cdn.jtvnw.net/ttv-boxart/1669470662_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2133072147,Mir Korabley,243611,True,https://static-cdn.jtvnw.net/ttv-boxart/2133072147_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+18122,World of Warcraft,123,True,https://static-cdn.jtvnw.net/ttv-boxart/18122-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1441208453,Once Human,204538,True,https://static-cdn.jtvnw.net/ttv-boxart/1441208453_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+516131,Shattered Pixel Dungeon,130394,True,https://static-cdn.jtvnw.net/ttv-boxart/516131_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+515214,Politics,,False,https://static-cdn.jtvnw.net/ttv-boxart/515214-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509658,Just Chatting,,False,https://static-cdn.jtvnw.net/ttv-boxart/509658-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+22706,The Void,3273,True,https://static-cdn.jtvnw.net/ttv-boxart/22706_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1931693784,Pokémon Champions,333568,True,https://static-cdn.jtvnw.net/ttv-boxart/1931693784_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1793489334,KORRIDOR,369386,True,https://static-cdn.jtvnw.net/ttv-boxart/1793489334_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1303405455,Architect: Land of Exiles,344792,True,https://static-cdn.jtvnw.net/ttv-boxart/1303405455-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+867271906,No Asteroids,427422,True,https://static-cdn.jtvnw.net/ttv-boxart/867271906_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+538054672,TEKKEN 8,217590,True,https://static-cdn.jtvnw.net/ttv-boxart/538054672_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+512953,ELDEN RING,119133,True,https://static-cdn.jtvnw.net/ttv-boxart/512953_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+21779,League of Legends,115,True,https://static-cdn.jtvnw.net/ttv-boxart/21779-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1393304883,Mir Tankov,252168,True,https://static-cdn.jtvnw.net/ttv-boxart/1393304883_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509672,IRL,,False,https://static-cdn.jtvnw.net/ttv-boxart/509672-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+499973,Always On,,True,https://static-cdn.jtvnw.net/ttv-boxart/499973-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+491487,Dead by Daylight,18866,True,https://static-cdn.jtvnw.net/ttv-boxart/491487-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+417528,Albion Online,19698,True,https://static-cdn.jtvnw.net/ttv-boxart/417528_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+29056,Knight Online,19795,True,https://static-cdn.jtvnw.net/ttv-boxart/29056_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2106425216,Gray Zone Warfare,275070,True,https://static-cdn.jtvnw.net/ttv-boxart/2106425216_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2067181260,The Legend of Zelda: Ocarina of Time,405460,True,https://static-cdn.jtvnw.net/ttv-boxart/2067181260_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1483574214,Games Done Quick,,True,https://static-cdn.jtvnw.net/ttv-boxart/1483574214-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518203,Sports,,False,https://static-cdn.jtvnw.net/ttv-boxart/518203-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+515025,Overwatch,125174,True,https://static-cdn.jtvnw.net/ttv-boxart/515025-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+498566,Slots,,True,https://static-cdn.jtvnw.net/ttv-boxart/498566-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1753787976,ROB RUN,416015,True,https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2425,Romancing SaGa 3,11313,True,https://static-cdn.jtvnw.net/ttv-boxart/2425_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+367978322,"Warhammer 40,000: Dawn of War IV",361859,True,https://static-cdn.jtvnw.net/ttv-boxart/367978322_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1867279146,Grand Theft Auto VI,52189,True,https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+401587136,Arena Breakout: Infinite,298915,True,https://static-cdn.jtvnw.net/ttv-boxart/401587136_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1709404023,RF Online Next,401458,True,https://static-cdn.jtvnw.net/ttv-boxart/1709404023_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2110853464,Petit Planet,370095,True,https://static-cdn.jtvnw.net/ttv-boxart/2110853464_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2070503153,Paddle Paddle Paddle,336330,True,https://static-cdn.jtvnw.net/ttv-boxart/2070503153_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+516575,VALORANT,126459,True,https://static-cdn.jtvnw.net/ttv-boxart/516575-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+27284,Retro,,True,https://static-cdn.jtvnw.net/ttv-boxart/27284-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+670138298,Madden NFL 27,400379,True,https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+456056841,Drunken Goddess Reflux,399414,True,https://static-cdn.jtvnw.net/ttv-boxart/456056841_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+515024,Diablo IV,125165,True,https://static-cdn.jtvnw.net/ttv-boxart/515024-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+506456,Satisfactory,90558,True,https://static-cdn.jtvnw.net/ttv-boxart/506456_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+417752,Talk Shows & Podcasts,,False,https://static-cdn.jtvnw.net/ttv-boxart/417752-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+386821,Black Desert,6292,True,https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+123184772,EA Sports FC 27,408819,True,https://static-cdn.jtvnw.net/ttv-boxart/123184772_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+506246,Fallout 76,103020,True,https://static-cdn.jtvnw.net/ttv-boxart/506246-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+30028,The Elder Scrolls V: Skyrim,472,True,https://static-cdn.jtvnw.net/ttv-boxart/30028_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+19976,MapleStory,9804,True,https://static-cdn.jtvnw.net/ttv-boxart/19976_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+18707,Grand Theft Auto IV,731,True,https://static-cdn.jtvnw.net/ttv-boxart/18707_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+743,Chess,,True,https://static-cdn.jtvnw.net/ttv-boxart/743-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+743214338,Brotato,199116,True,https://static-cdn.jtvnw.net/ttv-boxart/743214338_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+510344,Kingdom Two Crowns,27436,True,https://static-cdn.jtvnw.net/ttv-boxart/510344_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509660,Art,,False,https://static-cdn.jtvnw.net/ttv-boxart/509660-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2132205352,Deadlock,301298,True,https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1435206302,Slay the Spire II,296831,True,https://static-cdn.jtvnw.net/ttv-boxart/1435206302_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1092451091,HUNGER,323785,True,https://static-cdn.jtvnw.net/ttv-boxart/1092451091_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+464339927,ARC Raiders,185258,True,https://static-cdn.jtvnw.net/ttv-boxart/464339927-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+272263131,"Animals, Aquariums, and Zoos",,False,https://static-cdn.jtvnw.net/ttv-boxart/272263131-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+223869970,"Warhammer 40,000: Space Marine II",185252,True,https://static-cdn.jtvnw.net/ttv-boxart/223869970_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1282866981,Delta Force,262186,True,https://static-cdn.jtvnw.net/ttv-boxart/1282866981_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+11912,Pokémon XD: Gale of Darkness,2724,True,https://static-cdn.jtvnw.net/ttv-boxart/11912_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+517159,GUILTY GEAR -STRIVE-,125764,True,https://static-cdn.jtvnw.net/ttv-boxart/517159_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518873,"Warhammer 40,000: Darktide",135998,True,https://static-cdn.jtvnw.net/ttv-boxart/518873_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+492934,RESIDENT EVIL 7 biohazard,19562,True,https://static-cdn.jtvnw.net/ttv-boxart/492934_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+488190,Poker,,True,https://static-cdn.jtvnw.net/ttv-boxart/488190-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+461221,MARVEL Contest of Champions,28107,True,https://static-cdn.jtvnw.net/ttv-boxart/461221_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+13263,EVE Online,2584,True,https://static-cdn.jtvnw.net/ttv-boxart/13263-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2121549741,The Regreening,350554,True,https://static-cdn.jtvnw.net/ttv-boxart/2121549741_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518144,The Outlast Trials,127165,True,https://static-cdn.jtvnw.net/ttv-boxart/518144_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509663,Special Events,,False,https://static-cdn.jtvnw.net/ttv-boxart/509663-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2124871354,RuneScape: Dragonwilds,337712,True,https://static-cdn.jtvnw.net/ttv-boxart/2124871354_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1469308723,Software and Game Development,,True,https://static-cdn.jtvnw.net/ttv-boxart/1469308723-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1414406743,Europa Universalis V,342919,True,https://static-cdn.jtvnw.net/ttv-boxart/1414406743_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1292110812,TORMENTED SOULS II,262678,True,https://static-cdn.jtvnw.net/ttv-boxart/1292110812_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+31339,Project Zomboid,3189,True,https://static-cdn.jtvnw.net/ttv-boxart/31339_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+12839,Heroes of Might and Magic III: The Restoration of Erathia,364,True,https://static-cdn.jtvnw.net/ttv-boxart/12839_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+9455,Super Mario Bros. 3,1068,True,https://static-cdn.jtvnw.net/ttv-boxart/9455_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1000178598,Football Manager 27,420884,True,https://static-cdn.jtvnw.net/ttv-boxart/1000178598_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+551863622,Rewinding Cadence,350187,True,https://static-cdn.jtvnw.net/ttv-boxart/551863622_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+468010619,Warhammer Survivors,376145,True,https://static-cdn.jtvnw.net/ttv-boxart/468010619_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+116747788,"Pools, Hot Tubs, and Beaches",,False,https://static-cdn.jtvnw.net/ttv-boxart/116747788-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490422,StarCraft II,,True,https://static-cdn.jtvnw.net/ttv-boxart/490422-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+12924,Warcraft III,,True,https://static-cdn.jtvnw.net/ttv-boxart/12924-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2748,Magic: The Gathering,,True,https://static-cdn.jtvnw.net/ttv-boxart/2748-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2692,Super Mario 64,1074,True,https://static-cdn.jtvnw.net/ttv-boxart/2692_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1923236616,Magic Chess: Go Go,330884,True,https://static-cdn.jtvnw.net/ttv-boxart/1923236616_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+329951934,Pokémon Community Game,182241,True,https://static-cdn.jtvnw.net/ttv-boxart/329951934_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+52261088,Attack on Titan 3,404715,True,https://static-cdn.jtvnw.net/ttv-boxart/52261088_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+17828,The Legend of Zelda: Twilight Princess,1036,True,https://static-cdn.jtvnw.net/ttv-boxart/17828_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+509664,Tabletop RPGs,,True,https://static-cdn.jtvnw.net/ttv-boxart/509664-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+30475,FINAL FANTASY XIII-2,384,True,https://static-cdn.jtvnw.net/ttv-boxart/30475_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+460636,Bloodborne,7334,True,https://static-cdn.jtvnw.net/ttv-boxart/460636_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1510789205,Planet Zoo 2,402959,True,https://static-cdn.jtvnw.net/ttv-boxart/1510789205_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1115993535,Gears of War: Reloaded,342721,True,https://static-cdn.jtvnw.net/ttv-boxart/1115993535_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+687129551,Trackmania,133807,True,https://static-cdn.jtvnw.net/ttv-boxart/687129551-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+209738946,Wuthering Waves,202956,True,https://static-cdn.jtvnw.net/ttv-boxart/209738946_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+65632,DayZ,2117,True,https://static-cdn.jtvnw.net/ttv-boxart/65632_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+15229,Ragnarok Online,318,True,https://static-cdn.jtvnw.net/ttv-boxart/15229_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1210837377,Storybook Brawl,147511,True,https://static-cdn.jtvnw.net/ttv-boxart/1210837377_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+972169128,DRAGON QUEST MONSTERS: The Withered World,403174,True,https://static-cdn.jtvnw.net/ttv-boxart/972169128_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+669337588,Microsoft Flight Simulator 2024,252830,True,https://static-cdn.jtvnw.net/ttv-boxart/669337588_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+486494023,SCRAPSCRAP,432343,True,https://static-cdn.jtvnw.net/ttv-boxart/486494023_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+494806,Metaphor: ReFantazio,26602,True,https://static-cdn.jtvnw.net/ttv-boxart/494806_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+18864,Silent Hill: Homecoming,485,True,https://static-cdn.jtvnw.net/ttv-boxart/18864_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+4382,FINAL FANTASY V,419,True,https://static-cdn.jtvnw.net/ttv-boxart/4382_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+2686,PERFECT DARK,1463,True,https://static-cdn.jtvnw.net/ttv-boxart/2686_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+795788384,Trees Hate You,382400,True,https://static-cdn.jtvnw.net/ttv-boxart/795788384_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+624536948,EA Sports FC 26,353848,True,https://static-cdn.jtvnw.net/ttv-boxart/624536948_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+76929895,The Seven Deadly Sins: Origin,194143,True,https://static-cdn.jtvnw.net/ttv-boxart/76929895_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+490377,Sea of Thieves,11137,True,https://static-cdn.jtvnw.net/ttv-boxart/490377-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+369418,GeoGuessr,63350,True,https://static-cdn.jtvnw.net/ttv-boxart/369418_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+19801,Throne and Liberty,117294,True,https://static-cdn.jtvnw.net/ttv-boxart/19801_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+11386,Metal Gear Solid 2: Sons of Liberty,376,True,https://static-cdn.jtvnw.net/ttv-boxart/11386_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+346078625,Blood on the Clocktower,256090,True,https://static-cdn.jtvnw.net/ttv-boxart/346078625_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1751366933,Riftbound,,True,https://static-cdn.jtvnw.net/ttv-boxart/1751366933-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1131336879,Black Russia,318679,True,https://static-cdn.jtvnw.net/ttv-boxart/1131336879_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+514858,League of Legends: Wild Rift,124700,True,https://static-cdn.jtvnw.net/ttv-boxart/514858-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+30921,Rocket League,11198,True,https://static-cdn.jtvnw.net/ttv-boxart/30921-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+508455,Valheim,104967,True,https://static-cdn.jtvnw.net/ttv-boxart/508455_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+500188,Hunt: Showdown 1896,7291,True,https://static-cdn.jtvnw.net/ttv-boxart/500188_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+26936,Music,,False,https://static-cdn.jtvnw.net/ttv-boxart/26936-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+23857,Pokémon HeartGold/SoulSilver,,True,https://static-cdn.jtvnw.net/ttv-boxart/23857-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+20716,I Wanna Be the Guy,14143,True,https://static-cdn.jtvnw.net/ttv-boxart/20716_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1669431183,DJs,,False,https://static-cdn.jtvnw.net/ttv-boxart/1669431183-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1630982727,Where Winds Meet,214414,True,https://static-cdn.jtvnw.net/ttv-boxart/1630982727_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1478650472,Call of Duty: Modern Warfare 4,403310,True,https://static-cdn.jtvnw.net/ttv-boxart/1478650472_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+300890055,Always with You,349030,True,https://static-cdn.jtvnw.net/ttv-boxart/300890055_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+515349,Lineage II,2971,True,https://static-cdn.jtvnw.net/ttv-boxart/515349_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+493959,Red Dead Redemption II,25076,True,https://static-cdn.jtvnw.net/ttv-boxart/493959_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+491180,Twitch Plays,,True,https://static-cdn.jtvnw.net/ttv-boxart/491180-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+19554,iRacing,8204,True,https://static-cdn.jtvnw.net/ttv-boxart/19554_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1759349317,Holiday Harry,381069,True,https://static-cdn.jtvnw.net/ttv-boxart/1759349317_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+502829,R2 Online: Reign of Revolution,91269,True,https://static-cdn.jtvnw.net/ttv-boxart/502829_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+494184,Mobile Legends: Bang Bang,79392,True,https://static-cdn.jtvnw.net/ttv-boxart/494184_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+493597,New World: Aeternum,24654,True,https://static-cdn.jtvnw.net/ttv-boxart/493597_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+65876,Cyberpunk 2077,1877,True,https://static-cdn.jtvnw.net/ttv-boxart/65876-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+19357,Guild Wars 2,1183,True,https://static-cdn.jtvnw.net/ttv-boxart/19357_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518184,Phasmophobia,132516,True,https://static-cdn.jtvnw.net/ttv-boxart/518184_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+936822813,DOOM: The Dark Ages,302704,True,https://static-cdn.jtvnw.net/ttv-boxart/936822813_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+766571430,HELLDIVERS 2,250616,True,https://static-cdn.jtvnw.net/ttv-boxart/766571430_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+306019403,Phantom Blade Zero,250618,True,https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+213930085,Honkai: Star Rail,178282,True,https://static-cdn.jtvnw.net/ttv-boxart/213930085_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+499003,VRChat,33615,True,https://static-cdn.jtvnw.net/ttv-boxart/499003_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+602040818,NBA 2K27,408823,True,https://static-cdn.jtvnw.net/ttv-boxart/602040818_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+168648543,Battlefield 6,317407,True,https://static-cdn.jtvnw.net/ttv-boxart/168648543_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+743893402,WARDOGS,388285,True,https://static-cdn.jtvnw.net/ttv-boxart/743893402_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+31336,Metin2,3119,True,https://static-cdn.jtvnw.net/ttv-boxart/31336_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+499634,Crypto,76760,True,https://static-cdn.jtvnw.net/ttv-boxart/499634-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+504921,Dragon Ball Legends,95014,True,https://static-cdn.jtvnw.net/ttv-boxart/504921_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+617198044,Fast53,,True,https://static-cdn.jtvnw.net/ttv-boxart/617198044-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+21465,osu!,3012,True,https://static-cdn.jtvnw.net/ttv-boxart/21465_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1085589413,Quadrillion Carrots,415288,True,https://static-cdn.jtvnw.net/ttv-boxart/1085589413_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+518848097,I Can Smell You from Here,420262,True,https://static-cdn.jtvnw.net/ttv-boxart/518848097_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+511391,Hollow Knight: Silksong,115289,True,https://static-cdn.jtvnw.net/ttv-boxart/511391_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+499132,They Are Billions,36616,True,https://static-cdn.jtvnw.net/ttv-boxart/499132_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+33416,Starsector,18349,True,https://static-cdn.jtvnw.net/ttv-boxart/33416_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+32502,World of Warships,5587,True,https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+13332,Pokémon FireRed/LeafGreen,,True,https://static-cdn.jtvnw.net/ttv-boxart/13332-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1599346425,Co-working & Studying,,True,https://static-cdn.jtvnw.net/ttv-boxart/1599346425-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1506333641,Dead Island: Definitive Edition,34951,True,https://static-cdn.jtvnw.net/ttv-boxart/1506333641_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1496435078,Casino Simulator 2024,300450,True,https://static-cdn.jtvnw.net/ttv-boxart/1496435078_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1329153872,Pokémon Pokopia,366893,True,https://static-cdn.jtvnw.net/ttv-boxart/1329153872_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1960720223,SILENT HILL: townfall,222342,True,https://static-cdn.jtvnw.net/ttv-boxart/1960720223_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1119642287,Yu-Gi-Oh! Master Duel,159298,True,https://static-cdn.jtvnw.net/ttv-boxart/1119642287_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+103828,Pokémon X/Y,,True,https://static-cdn.jtvnw.net/ttv-boxart/103828-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+71375,Star Citizen,1595,True,https://static-cdn.jtvnw.net/ttv-boxart/71375_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+450732811,Night Crows,290671,True,https://static-cdn.jtvnw.net/ttv-boxart/450732811_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+344035090,Kingdom Come: Deliverance II,298526,True,https://static-cdn.jtvnw.net/ttv-boxart/344035090_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+322666419,Caribbean Legend,268309,True,https://static-cdn.jtvnw.net/ttv-boxart/322666419_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+510056,Epic Seven,112191,True,https://static-cdn.jtvnw.net/ttv-boxart/510056_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+491931,Escape from Tarkov,15536,True,https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+394568,RimWorld,9789,True,https://static-cdn.jtvnw.net/ttv-boxart/394568-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+23020,ROBLOX,17269,True,https://static-cdn.jtvnw.net/ttv-boxart/23020_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+5492,Diablo,125,True,https://static-cdn.jtvnw.net/ttv-boxart/5492_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1804231074,MapleStory Worlds,215955,True,https://static-cdn.jtvnw.net/ttv-boxart/1804231074_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1329999471,"Once,in Times of Chaos",164248,True,https://static-cdn.jtvnw.net/ttv-boxart/1329999471_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+513181,Genshin Impact,119277,True,https://static-cdn.jtvnw.net/ttv-boxart/513181_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00
+1514404776,Potato Please,420360,True,https://static-cdn.jtvnw.net/ttv-boxart/1514404776_IGDB-285x380.jpg,2026-12-09 10:08:05.795764+00:00

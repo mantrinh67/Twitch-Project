@@ -1,0 +1,33 @@
+{
+  "snapshot_id": "20261209_095924Z",
+  "dt": "2026-12-09",
+  "source": "csv_backfill",
+  "written_at_utc": "2026-12-10T10:40:22.159419+00:00",
+  "elapsed_seconds": null,
+  "tables": {
+    "streams": {
+      "rows": 2998,
+      "columns": 17,
+      "file": "streams.parquet",
+      "bytes": 545698
+    },
+    "creators": {
+      "rows": 2998,
+      "columns": 12,
+      "file": "creators.parquet",
+      "bytes": 658295
+    },
+    "games": {
+      "rows": 454,
+      "columns": 6,
+      "file": "games.parquet",
+      "bytes": 26088
+    },
+    "videos": {
+      "rows": 4689,
+      "columns": 19,
+      "file": "videos.parquet",
+      "bytes": 682751
+    }
+  }
+}

@@ -4,7 +4,7 @@ An end-to-end **Medallion + Kimball Data Warehouse & Quantitative Creator Econom
 
 ---
 
-## 1. System Architecture (Medallion + Kimball Star Schema)
+## 1. System Architecture (Medallion + Kimball Star Schema) 
 
 ```mermaid
 flowchart LR

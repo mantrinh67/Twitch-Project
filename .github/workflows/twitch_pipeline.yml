@@ -1,6 +1,10 @@
 name: Twitch Medallion Pipeline (Cloud Cron)
 
 on:
+  push:
+    branches:
+      - main
+
   schedule:
     # Daily Full Cadence (00:00 UTC = 07:00 VN): 100% Streams + Creators + Games + Channels + Followers + VODs
     - cron: "0 0 * * *"
